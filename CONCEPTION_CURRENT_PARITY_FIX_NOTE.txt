@@ -1,0 +1,3 @@
+Conception dashboard fix applied:
+- AI details now count inseminations within the current parity only.
+- Date of last calving now comes from the same parity linked to that AI event.
